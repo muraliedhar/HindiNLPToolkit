@@ -26,3 +26,4 @@ taru/workspace/results/
 __pycache__/
 *.pyc
 .venv/
+taru/workspace/bin/
